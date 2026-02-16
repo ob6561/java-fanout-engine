@@ -1,0 +1,18 @@
+
+# AI Prompts used for Fan-Out Engine Development
+
+## 1. Initial Research & Architecture
+> "How do I implement a high-throughput fan-out pattern in Java 21 using Virtual Threads? I need to read from a large file, transform the data, and send it to multiple sinks (REST, gRPC, DB) in parallel. What concurrency primitives (CompletableFuture, ExecutorService) are best suited for this with Virtual Threads to avoid OOM?"
+
+## 2. Configuration Loading
+> "Show me a clean way to load nested YAML configuration in Java without using Spring Boot. I want to map 'application.yaml' directly to a POJO class using SnakeYAML."
+
+## 3. Rate Limiting Implementation
+> "I need a simple Token Bucket rate limiter implementation in Java using a Semaphore and ScheduledExecutorService. It should allow 'N' permits per second and refill automatically."
+
+## 4. Design Pattern for Transformation
+> "Suggest a design pattern to handle multiple data transformation formats (JSON, XML, Protobuf) for the same domain object. I want to easily plug in new transformers in the future."
+> *Use the Strategy Pattern for this.*
+
+## 5. Testing with Mockito
+> "How can I unit test a class that uses Virtual Threads and an ExecutorService? I want to mock the 'Sink' interface and verify that the 'send' method is called 'N' times. Show me a Mockito example."

@@ -1,0 +1,5 @@
+{"id": "rec1", "payload": {"name": "Alice", "age": 30}}
+{"id": "rec2", "payload": {"name": "Bob", "age": 25}}
+{"id": "rec3", "payload": {"name": "Charlie", "age": 35}}
+{"id": "rec4", "payload": {"name": "David", "age": 28}}
+{"id": "rec5", "payload": {"name": "Eve", "age": 22}}
